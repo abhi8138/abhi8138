@@ -1,9 +1,9 @@
 ### Hi, I'm Abhinav
 
-Bioinformatician / data scientist working on multi-omics biomarker
-discovery (transcriptomics, proteomics, metabolomics, genomics) and NGS
-pipeline development. PhD in Experimental Medicine (UBC), currently a
-postdoctoral fellow at UBC's PROOF Centre of Excellence.
+Bioinformatician/data scientist working on multi-omics biomarker
+discovery (transcriptomics, proteomics, metabolomics, epigenetics) and NGS
+pipeline development. PhD in Experimental Medicine (UBC), currently 
+working at UBC's PROOF Centre of Excellence.
 
 **Focus areas:** variant calling and NGS pipelines on HPC, multi-omics ML
 (mixOmics/DIABLO, penalized regression), reproducible workflow design.
@@ -20,7 +20,7 @@ postdoctoral fellow at UBC's PROOF Centre of Excellence.
 
 - [`rna-seq-quantification-pipeline`](https://github.com/abhi8138/rna-seq-quantification-pipeline)
   QC and transcript-quantification pipeline (seqkit, fastp, Salmon) run at
-  scale on 1,000+ long-COVID biobank samples via SLURM array jobs.
+  scale on 1,300+ long-COVID biobank samples via SLURM array jobs.
 
 ---
 
